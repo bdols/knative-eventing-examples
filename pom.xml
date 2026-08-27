@@ -6,7 +6,7 @@
   <name>knative-eventing-examples</name>
   <description>knative-eventing-examples</description>
   <properties>
-		<version.camel>3.0.1</version.camel>
+		<version.camel>4.14.8</version.camel>
 		<version.debezium>1.0.0.Final</version.debezium>
 		<version.debezium.tag>1.0</version.debezium.tag>
 		<version.postgresql.driver>42.2.9</version.postgresql.driver>
